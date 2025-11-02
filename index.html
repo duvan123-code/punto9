@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estilos para Impresión</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Ejemplo de Estilos para Impresión</h1>
+    <p>Este documento muestra cómo usar media queries para imprimir con un estilo diferente.</p>
+  </header>
+
+  <main>
+    <section class="contenido">
+      <h2>1. ¿Qué es @media print?</h2>
+      <p>
+        Es una regla de CSS que permite definir estilos que solo se aplican al momento de imprimir un documento.
+        Se usa para adaptar el contenido a un formato más limpio y legible en papel.
+      </p>
+
+      <h2>2. ¿Por qué es importante?</h2>
+      <p>
+        Porque una página diseñada para pantalla puede tener colores, fondos o elementos que no se ven bien al imprimir.
+        Con estilos de impresión, se puede ocultar contenido innecesario, cambiar colores a blanco y negro, y ajustar márgenes.
+      </p>
+
+      <h2>3. Elementos de ejemplo</h2>
+      <p>
+        A continuación, verás una tabla y un bloque de texto que se verán diferentes cuando se imprima.
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Dispositivo</th>
+            <th>Uso</th>
+            <th>Tipo de Media Query</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Computador</td>
+            <td>Diseño en pantalla</td>
+            <td>@media screen</td>
+          </tr>
+          <tr>
+            <td>Impresora</td>
+            <td>Formato de impresión</td>
+            <td>@media print</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <aside class="sidebar">
+      <h3>Menú lateral</h3>
+      <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Artículos</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+      <p class="nota">Este menú no aparecerá al imprimir.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>© 2025 - Proyecto de estilos para impresión</p>
+  </footer>
+</body>
+</html>

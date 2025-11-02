@@ -1,0 +1,120 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f0f4f8;
+  color: #333;
+}
+
+header {
+  background-color: #007bff;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.contenido {
+  flex: 3;
+  background-color: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.sidebar {
+  flex: 1;
+  background-color: #d1ecf1;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin-bottom: 0.5rem;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #007bff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th, td {
+  border: 1px solid #aaa;
+  padding: 0.5rem;
+  text-align: left;
+}
+
+th {
+  background-color: #007bff;
+  color: white;
+}
+
+footer {
+  background-color: #007bff;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+
+@media print {
+  /* Fondo blanco y texto negro */
+  body {
+    background: white !important;
+    color: black !important;
+    font-size: 12pt;
+  }
+
+  header, footer {
+    background: none;
+    color: black;
+    text-align: center;
+    border-bottom: 1px solid #000;
+  }
+
+  /* Ocultar elementos no necesarios */
+  .sidebar, .nota {
+    display: none;
+  }
+
+  /* Ajustar ancho y márgenes del contenido */
+  .contenido {
+    box-shadow: none;
+    border: none;
+    width: 100%;
+  }
+
+  /* Tablas sin color de fondo */
+  th {
+    background-color: #ccc;
+    color: black;
+  }
+
+  /* Evitar enlaces subrayados largos */
+  a::after {
+    content: " (" attr(href) ")";
+    font-size: 10pt;
+  }
+
+  /* Márgenes de impresión */
+  @page {
+    margin: 1.5cm;
+  }
+}
